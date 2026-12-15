@@ -6,7 +6,7 @@ pipeline {
     IMAGE_NAME = "venkatesan004/project-4-multibranch-pipeline"
     IMAGE_TAG = "${BUILD_NUMBER}"
     CONTAINER_NAME = "project-4-multibranch-pipeline"
-    EMAIL_TO = "venkatesangunaraj@gmail.com"
+    EMAIL_TO = "bms23siva@gmail.com"
     DOCKER_CREDENTIALS = "dockerhub-credentials"
   }
 
